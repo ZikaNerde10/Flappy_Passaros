@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Scripts",
-    "path":"folders/Scripts.yy",
+    "name":"Background",
+    "path":"folders/Scripts/Background.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
