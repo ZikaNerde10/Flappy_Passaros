@@ -27,8 +27,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Scripts",
-    "path":"folders/Scripts.yy",
+    "name":"Passaros",
+    "path":"folders/Scripts/Passaros.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
